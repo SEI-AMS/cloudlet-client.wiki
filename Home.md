@@ -23,3 +23,7 @@ Upon execution, this version of the Cloudlet Client displays the App Store butto
 4. Creates a list of unique cloudlet-ready apps and asks the user to select an app for installation. 
 5. Sends an app request to the cloudlet, downloads the selected app, and installs it on the mobile device.
 6. Exits the app or passes control to the installed cloudlet-ready app.
+
+Cloudlet server information available at [pycloud](https://github.com/SEI-AMS/pycloud).
+
+Library for creating cloudlet-ready aps available at [client-lib-android](https://github.com/SEI-AMS/client-lib-android/wiki).
