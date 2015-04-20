@@ -10,3 +10,8 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 - android-logger ([SLF4J](http://slf4j.org/) Logger for Android)
 - speech-server (Test server: Speech Recognition Server based on [Sphinx](http://cmusphinx.sourceforge.net/))
 - speech-android (Test client: Speech Recognition Client)
+
+# Cloudlet Client
+
+cloudlet-client is an Android app that is used to discover cloudlets in the environment and obtain cloudlet-enabled apps that can then be used to interact with cloudlets at runtime to offload computation and data.
+
