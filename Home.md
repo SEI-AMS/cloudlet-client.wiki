@@ -13,7 +13,7 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 
 # Cloudlet Client
 
-cloudlet-client is an Android app that is used to discover cloudlets in the environment and obtain cloudlet-enabled apps that can then be used to interact with cloudlets at runtime to offload computation and data.
+cloudlet-client is an Android app that is used to discover cloudlets in the environment and obtain cloudlet-ready apps that can interact with cloudlets at runtime to offload computation and data.
 
 Upon execution, this version of the Cloudlet Client displays the App Store button that performs the following steps when pressed:
 
@@ -21,8 +21,12 @@ Upon execution, this version of the Cloudlet Client displays the App Store butto
 2. Discovers cloudlets in the environment using a protocol based on [zeroconf](http://www.zeroconf.org) and creates a list with all available cloudlets (IP address and port of the cloudlet server).
 3. Sends requests to all cloudlets for the list of available cloudlet-ready apps.
 4. Creates a list of unique cloudlet-ready apps and asks the user to select an app for installation. 
-5. Sends an app request to the cloudlet, downloads the selected app, and installs it on the mobile device.
-6. Exits the app or passes control to the installed cloudlet-ready app.
+
+Once the user selects the cloudlet-ready app that is wishes to install, the  Cloudlet Client:
+
+1. Sends an app request to the cloudlet and downloads the selected app.
+2. Installs the app on the mobile device.
+3. Displays the option to exit the Cloudlet Client or execute the installed cloudlet-ready app.
 
 Cloudlet server information available at [pycloud](https://github.com/SEI-AMS/pycloud).
 
